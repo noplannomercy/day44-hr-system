@@ -1,0 +1,14 @@
+[
+  {
+    "page_name": "Dashboard Page",
+    "url": "http://localhost:3000/",
+    "elements": {},
+    "tests": [
+      {
+        "type": "Authentication",
+        "test": "Dashboard Page redirects to login when not authenticated"
+      }
+    ],
+    "redirected_to_login": true
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "page_name": "Attendance Page",
+    "url": "http://localhost:3000/attendance",
+    "elements": {},
+    "tests": [
+      {
+        "type": "Authentication",
+        "test": "Attendance Page redirects to login when not authenticated"
+      }
+    ],
+    "redirected_to_login": true
+  },
+  {
+    "page_name": "Leaves Page",
+    "url": "http://localhost:3000/leaves",
+    "elements": {},
+    "tests": [
+      {
+        "type": "Authentication",
+        "test": "Leaves Page redirects to login when not authenticated"
+      }
+    ],
+    "redirected_to_login": true
+  }
+]

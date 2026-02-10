@@ -1,0 +1,26 @@
+[
+  {
+    "page_name": "Salaries Page",
+    "url": "http://localhost:3000/salaries",
+    "elements": {},
+    "tests": [
+      {
+        "type": "Authentication",
+        "test": "Salaries Page redirects to login when not authenticated"
+      }
+    ],
+    "redirected_to_login": true
+  },
+  {
+    "page_name": "Evaluations Page",
+    "url": "http://localhost:3000/evaluations",
+    "elements": {},
+    "tests": [
+      {
+        "type": "Authentication",
+        "test": "Evaluations Page redirects to login when not authenticated"
+      }
+    ],
+    "redirected_to_login": true
+  }
+]

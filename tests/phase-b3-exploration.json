@@ -1,0 +1,38 @@
+[
+  {
+    "page_name": "Departments Page",
+    "url": "http://localhost:3000/departments",
+    "elements": {},
+    "tests": [
+      {
+        "type": "Authentication",
+        "test": "Departments Page redirects to login when not authenticated"
+      }
+    ],
+    "redirected_to_login": true
+  },
+  {
+    "page_name": "Positions Page",
+    "url": "http://localhost:3000/positions",
+    "elements": {},
+    "tests": [
+      {
+        "type": "Authentication",
+        "test": "Positions Page redirects to login when not authenticated"
+      }
+    ],
+    "redirected_to_login": true
+  },
+  {
+    "page_name": "Organization Chart Page",
+    "url": "http://localhost:3000/organization",
+    "elements": {},
+    "tests": [
+      {
+        "type": "Authentication",
+        "test": "Organization Chart Page redirects to login when not authenticated"
+      }
+    ],
+    "redirected_to_login": true
+  }
+]
